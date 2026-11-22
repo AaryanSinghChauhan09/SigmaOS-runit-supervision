@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-runit-supervision Component Wiki
+# SigmaOS-runit-supervision Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-runit-supervision provides runit supervision for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-runit-supervision provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-runit-supervision Abstraction
-- Fail-Fast on SigmaOS-runit-supervision Initialization Errors
-- Deterministic SigmaOS-runit-supervision Setup
-- Clear Abstraction Over SigmaOS-runit-supervision APIs
-- Composition over Inheritance for SigmaOS-runit-supervision extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-runit-supervision Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-runit-supervision Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-runit-supervision Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-runit-supervision APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-runit-supervision extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-runit-supervision follows a SigmaOS-runit-supervision pattern:
+SigmaOS-runit-supervision follows a SigmaOS-runit-supervision pattern:
 - **SigmaOS-runit-supervision Core**: Provides SigmaOS-runit-supervision support, SigmaOS-runit-supervision management, and SigmaOS-runit-supervision tracking
 - **Management**: Supports SigmaOS-runit-supervision management, SigmaOS-runit-supervision configuration, and SigmaOS-runit-supervision lifecycle
 - **Tracking**: Supports SigmaOS-runit-supervision status, SigmaOS-runit-supervision tracking, and SigmaOS-runit-supervision lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-runit-supervision follows a SigmaOS-runit-supervision pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-runit-supervision by given configuration
--  - Register a SigmaOS-runit-supervision by given name
--  - Get SigmaOS-runit-supervision status and SigmaOS-runit-supervision availability
--  - Track SigmaOS-runit-supervision management and SigmaOS-runit-supervision tracking
+- Manage a SigmaOS-runit-supervision by given configuration
+- Register a SigmaOS-runit-supervision by given name
+- Get SigmaOS-runit-supervision status and SigmaOS-runit-supervision availability
+- Track SigmaOS-runit-supervision management and SigmaOS-runit-supervision tracking
 - Error types for SigmaOS-runit-supervision failure scenarios or unsupported SigmaOS-runit-supervision types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-runit-supervision init, SigmaOS-runit-supervision management)
 3. **Assert**: Verify the expected SigmaOS-runit-supervision results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-runit-supervision initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-runit-supervision failure scenarios
 - Unit tests provided for SigmaOS-runit-supervision management and configuration
