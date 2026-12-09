@@ -1,5 +1,9 @@
 //! runit-supervision — backend-dispatch library.
+//!
+//! Plus a runit model: service-dir inspection, runsvdir scanning,
+//! sv control commands, svlogd arg parsing, check/finish gating.
 #![forbid(unsafe_code)]
+pub mod runit;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
