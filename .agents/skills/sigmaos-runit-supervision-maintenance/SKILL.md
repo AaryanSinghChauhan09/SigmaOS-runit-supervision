@@ -1,6 +1,6 @@
 ---
 name: sigmaos-runit-supervision-maintenance
-description: Maintain SigmaOS-runit-supervision (system): runit supervision
+description: "Maintain SigmaOS-runit-supervision (system): runit supervision"
 ---
 
 # SigmaOS-runit-supervision Maintenance & Parity Skill
