@@ -7,7 +7,7 @@ description = "runit supervision"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-runit-supervision"]
 depends_on = []
 
 [maturity]
