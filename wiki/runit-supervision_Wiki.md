@@ -4,7 +4,7 @@ runit supervision
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-runit-supervision`
 - **Maturity:** Implemented
 - **Language:** rust
 
