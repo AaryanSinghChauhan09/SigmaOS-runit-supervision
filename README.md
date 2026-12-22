@@ -1,6 +1,6 @@
 # SigmaOS-runit-supervision
 
-- **Description:** runit supervision
+- **Description:** runit service supervision — service-dir inspection, runsvdir scanning, sv control commands, svlogd argument parsing, and check/finish gating
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~480 non-empty LOC
 - **Tests:** `tests/` present

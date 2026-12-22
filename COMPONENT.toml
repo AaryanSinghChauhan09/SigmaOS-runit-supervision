@@ -3,7 +3,7 @@ name = "SigmaOS-runit-supervision"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "runit supervision"
+description = "runit service supervision — service-dir inspection, runsvdir scanning, sv control commands, svlogd argument parsing, and check/finish gating"
 upstream = []
 
 [contract]

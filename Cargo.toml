@@ -3,7 +3,7 @@ name = "SigmaOS-runit-supervision"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "runit supervision"
+description = "runit service supervision — service-dir inspection, runsvdir scanning, sv control commands, svlogd argument parsing, and check/finish gating"
 
 [lib]
 name = "runit_supervision"

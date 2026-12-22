@@ -1,6 +1,6 @@
 # SigmaOS-runit-supervision Component Wiki
 
-runit supervision
+runit service supervision — service-dir inspection, runsvdir scanning, sv control commands, svlogd argument parsing, and check/finish gating
 
 ## Component contract
 

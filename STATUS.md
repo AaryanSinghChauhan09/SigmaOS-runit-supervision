@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** runit supervision
+- **Description:** runit service supervision — service-dir inspection, runsvdir scanning, sv control commands, svlogd argument parsing, and check/finish gating
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-runit-supervision` · Version `0.1.0` · Kind `init_system` · Category `Init System`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
