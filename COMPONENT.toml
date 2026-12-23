@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "runit service supervision — service-dir inspection, runsvdir scanning, sv control commands, svlogd argument parsing, and check/finish gating"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
